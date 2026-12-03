@@ -1,0 +1,55 @@
+# macOS / editor state
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Xcode local state and generated output
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+.build/
+build/
+Builds/
+*.xcresult/
+*.xcarchive/
+*.dSYM/
+*.app/
+*.ipa
+*.dmg
+*.zip
+ModuleCache/
+
+# Credentials and personal/runtime data
+.env
+.env.*
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+conversations-*.json
+tasks.json
+credentials.json
+secrets.json
+logs/
+*.log
+
+# Backups / temporary artifacts
+Backups/
+AgentRuntimeBackups/
+*.bak
+*.backup
+*.backup.*
+*.orig
+*.rej
+*.tmp
+*.temp
+__pycache__/
